@@ -1,0 +1,27 @@
+.pillar-card {
+  background-color: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: var(--radius-lg);
+  padding: var(--space-6);
+}
+
+.pillar-card__tag {
+  display: inline-block;
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #f4c27f;
+  margin-bottom: var(--space-3);
+}
+
+.pillar-card__title {
+  font-size: var(--text-xl);
+  color: #ffffff;
+  margin-bottom: var(--space-3);
+}
+
+.pillar-card__desc {
+  font-size: var(--text-sm);
+  color: rgba(249, 251, 250, 0.78);
+}

@@ -1,0 +1,85 @@
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.55fr;
+  gap: var(--space-8);
+  align-items: start;
+}
+
+.contact-aside {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.contact-card {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  padding: var(--space-6);
+  box-shadow: var(--shadow-sm);
+}
+
+.contact-card h3 {
+  font-size: var(--text-xl);
+  margin-bottom: var(--space-5);
+}
+
+.contact-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.contact-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+}
+
+.contact-list svg {
+  color: var(--color-primary);
+  margin-top: 3px;
+  flex-shrink: 0;
+}
+
+.contact-list strong {
+  display: block;
+  font-size: var(--text-sm);
+}
+
+.contact-list span {
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}
+
+.contact-ai-box {
+  background: linear-gradient(135deg, #07281f, #0b3b2e);
+  color: #ffffff;
+  border-radius: var(--radius-xl);
+  padding: var(--space-6);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-3);
+}
+
+.contact-ai-box svg {
+  color: #f4c97e;
+}
+
+.contact-ai-box h4 {
+  color: #ffffff;
+  font-size: var(--text-lg);
+}
+
+.contact-ai-box p {
+  font-size: var(--text-sm);
+  color: rgba(248, 251, 250, 0.78);
+}
+
+@media (max-width: 920px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+}

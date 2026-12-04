@@ -1,0 +1,60 @@
+.region-tile {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  min-height: 175px;
+  display: flex;
+  align-items: flex-end;
+  color: #ffffff;
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition-base), box-shadow var(--transition-base);
+}
+
+.region-tile .scenic-art {
+  position: absolute;
+  inset: 0;
+  height: 100% !important;
+}
+
+.region-tile:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+.region-tile__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(9, 26, 20, 0.92) 15%, rgba(9, 26, 20, 0.25) 100%);
+}
+
+.region-tile__content {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  padding: var(--space-5);
+}
+
+.region-tile__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-1);
+}
+
+.region-tile__top h3 {
+  color: #ffffff;
+  font-size: var(--text-xl);
+}
+
+.region-tile__sub {
+  font-size: var(--text-sm);
+  color: rgba(249, 251, 250, 0.85);
+  margin-bottom: var(--space-2);
+}
+
+.region-tile__highlights {
+  font-size: var(--text-xs);
+  color: #f4c27f;
+  font-weight: 600;
+}
